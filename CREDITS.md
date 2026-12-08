@@ -3,7 +3,8 @@
 Coffret is built on the UI library of [Noctalia](https://github.com/noctalia-dev/noctalia) and
 borrows application plumbing from [Luciole](https://github.com/noctalia-dev/luciole) by way of
 [Plume](https://github.com/MarkusVolk/plume) and [Etal](https://github.com/MarkusVolk/etal).
-Noctalia and Luciole are MIT licensed, Copyright (c) 2026 noctalia-dev.
+Noctalia and Luciole are MIT licensed, Copyright (c) 2026 Noctalia Authors and Copyright (c) 2026
+Luciole Authors.
 
 - `lib/` is an unchanged copy of Noctalia's `lib/` with `third_party/wuffs/` for the codec pack,
   refreshed with `tools/sync-lib.sh`. Changes to it belong upstream.
